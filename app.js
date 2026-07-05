@@ -68,4 +68,4 @@ function reiniciarJogo() {
     document.getElementById('reiniciar').setAttribute('disabled',true);
 }
 
-
+console.log("Desafio do Número Secreto inicializado com sucesso!");
